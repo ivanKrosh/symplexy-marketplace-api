@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SymplexyMarketplace.Api", "SymplexyMarketplace.Api\SymplexyMarketplace.Api.csproj", "{503A01BB-474D-4234-A4EF-5A2DD1FA8B7B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SymplexyMarketplace.Application", "SymplexyMarketplace.Application\SymplexyMarketplace.Application.csproj", "{FE200989-6DF4-4E01-8C25-8E75CDBDEC9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SymplexyMarketplace.Infrastructure", "SymplexyMarketplace.Infrastructure\SymplexyMarketplace.Infrastructure.csproj", "{914D7B55-6DC6-41AD-91EC-EE08336271A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{503A01BB-474D-4234-A4EF-5A2DD1FA8B7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{503A01BB-474D-4234-A4EF-5A2DD1FA8B7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{503A01BB-474D-4234-A4EF-5A2DD1FA8B7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{503A01BB-474D-4234-A4EF-5A2DD1FA8B7B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FE200989-6DF4-4E01-8C25-8E75CDBDEC9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE200989-6DF4-4E01-8C25-8E75CDBDEC9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE200989-6DF4-4E01-8C25-8E75CDBDEC9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE200989-6DF4-4E01-8C25-8E75CDBDEC9A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{914D7B55-6DC6-41AD-91EC-EE08336271A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{914D7B55-6DC6-41AD-91EC-EE08336271A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{914D7B55-6DC6-41AD-91EC-EE08336271A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{914D7B55-6DC6-41AD-91EC-EE08336271A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
