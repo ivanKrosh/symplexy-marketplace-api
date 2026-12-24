@@ -6,4 +6,15 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="MediatR" Version="12.5.0" />
+      <PackageReference Include="Microsoft.Extensions.Logging" Version="9.0.11" />
+      <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.11" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Platforms\Commands\" />
+      <Folder Include="Platforms\Queries\" />
+    </ItemGroup>
+
 </Project>

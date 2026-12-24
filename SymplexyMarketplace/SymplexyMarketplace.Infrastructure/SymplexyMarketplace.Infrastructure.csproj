@@ -6,4 +6,19 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Google.Apis" Version="1.72.0" />
+      <PackageReference Include="Google.Apis.Auth" Version="1.72.0" />
+      <PackageReference Include="Google.Apis.Drive.v3" Version="1.72.0.3938" />
+      <PackageReference Include="Google.Apis.Sheets.v4" Version="1.70.0.3819" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.10" />
+      <PackageReference Include="Microsoft.EntityFrameworkCore.Abstractions" Version="9.0.10" />
+      <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.11" />
+      <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.4" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\SymplexyMarketplace.Application\SymplexyMarketplace.Application.csproj" />
+    </ItemGroup>
+
 </Project>
